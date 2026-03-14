@@ -1,0 +1,36 @@
+filters:
+  and:
+    - file.hasProperty("title")
+properties:
+  file.name:
+    displayName: File Name
+views:
+  - type: table
+    name: Table
+    filters:
+      and:
+        - file.inFolder("reference material")
+    order:
+      - title
+      - edition
+      - latest
+      - year
+      - authors
+      - file.links
+      - link
+      - file.mtime
+    sort:
+      - property: file.embeds
+        direction: DESC
+      - property: link
+        direction: DESC
+      - property: title
+        direction: DESC
+      - property: file.name
+        direction: ASC
+    columnSize:
+      note.title: 152
+      note.latest: 70
+      note.authors: 147
+      file.links: 152
+      note.link: 145

@@ -1,0 +1,22 @@
+- page outline:
+	- Properties: title, publish, tags, todo list
+		- tags:
+			- `NURS` → subdomain
+			- `PHYSIO`
+			- `CHEM`
+- citation:
+	- Publication Manual of the American Psychological Association, Seventh Edition: Author Last Name, Author First Initial. Author Middle Initial. (Date). *Title of the book.* Publisher Name. DOI or URL
+	- Whole Author: Author, A. A., & Author, B. B. (Year). *Title of book: Subtitle* (pp. xx–xx). Publisher Name.
+	- Editors: Author, A. A., & Author, B. B. (Year). Title of chapter. In E. D. Editor (Ed.), *Title of book* (pp. xx–xx). Publisher Name.
+- some attachment filename formats
+	- `anatomy_system-figure-name`, `in-situ`
+	- system:
+		- `nmt`: nose, mouth, throat
+		- `integument`: skin, nails, hair
+		- samples: `integument_abnormality`, `nmt_disorder-manifestations`
+	- `clinical-portrait_pathology`
+	- `decision-making-chart_name`
+	- `form_name`, any forms that the clinician or client fills out
+	- `procedure_name`, procedures such as
+	- `system_image/disorder/example/figure`
+	- `physiology_name` idk about this one, literally any figure that features
